@@ -6,6 +6,7 @@
 docker-machine tiene varios comandos, por ejemplo `docker-machine ls` para ver las maquinas virtuales.
 
 # Iniciar swarm
+`docker swarm init` o desde una maquina virtual
 ` docker-machine ssh <host_name> "docker swarm init --advertise-addr <host_ip>"`
 
 * Con eso <host_name> se trasforma en manager.
