@@ -1,3 +1,3 @@
 Welcome to the learning-docker-swarm wiki!
 
-1.  [[Instalar Virtual Box para nodos virtuales]]
+1.  [[Creando un cluster de maquinas virtuales con Virtual Box]]
